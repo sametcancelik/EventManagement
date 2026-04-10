@@ -1,0 +1,17 @@
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.csproj.AssemblyReference.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.AssemblyInfoInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.AssemblyInfo.cs
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Infrastructure.deps.json
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Infrastructure.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Infrastructure.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Application.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Domain.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Application.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/bin/Debug/net9.0/GH.Domain.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infra.AF46D790.Up2Date
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/refint/GH.Infrastructure.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/GH.Infrastructure.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Infrastructure/obj/Debug/net9.0/ref/GH.Infrastructure.dll

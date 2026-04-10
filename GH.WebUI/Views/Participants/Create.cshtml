@@ -1,0 +1,63 @@
+@model GH.Application.DTOs.Participants.ParticipantCreateRequest
+@{
+    ViewData["Title"] = "Katılımcı Ekle";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-primary text-white py-3">
+                <h5 class="card-title mb-0">
+                    <i class="bi bi-person-plus-fill me-2"></i>Yeni Katılımcı Kaydı
+                </h5>
+            </div>
+            <div class="card-body p-4">
+                <p class="text-muted small mb-4">Lütfen katılımcı bilgilerini eksiksiz doldurunuz. Form hem istemci hem de sunucu tarafında doğrulanacaktır.</p>
+                
+                <form asp-action="Create" method="post" class="row g-4">
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                    <div class="col-md-6">
+                        <label asp-for="FirstName" class="form-label fw-bold">Ad</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light"><i class="bi bi-person"></i></span>
+                            <input asp-for="FirstName" class="form-control" placeholder="Örn: Ahmet" />
+                        </div>
+                        <span asp-validation-for="FirstName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="LastName" class="form-label fw-bold">Soyad</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light"><i class="bi bi-person-badge"></i></span>
+                            <input asp-for="LastName" class="form-control" placeholder="Örn: Yılmaz" />
+                        </div>
+                        <span asp-validation-for="LastName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-12">
+                        <label asp-for="Email" class="form-label fw-bold">E-posta Adresi</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light"><i class="bi bi-envelope"></i></span>
+                            <input asp-for="Email" type="email" class="form-control" placeholder="ahmet.yilmaz@example.com" />
+                        </div>
+                        <span asp-validation-for="Email" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-12 mt-5 d-flex justify-content-between align-items-center">
+                        <a class="btn btn-outline-secondary px-4" asp-controller="Home" asp-action="Index">
+                            <i class="bi bi-arrow-left me-2"></i>Vazgeç
+                        </a>
+                        <button type="submit" class="btn btn-primary px-5 shadow-sm">
+                            <i class="bi bi-check-circle me-2"></i>Katılımcıyı Kaydet
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

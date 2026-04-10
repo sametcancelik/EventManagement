@@ -1,0 +1,61 @@
+@{
+    ViewData["Title"] = "GoRest Yönetimi";
+}
+<div class="container py-4" id="gorestApp">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>GoRest Kullanıcı Yönetimi</h2>
+    </div>
+    <div class="row">
+        <div class="col-md-7">
+            <div id="userListContainer" class="card">
+                <div class="card-header d-flex justify-content-between">
+                    <span>Kullanıcılar</span>
+                    <div class="btn-group btn-group-sm">
+                        <button id="prevPageBtn" class="btn btn-outline-secondary">Önceki</button>
+                        <button id="nextPageBtn" class="btn btn-outline-secondary">Sonraki</button>
+                    </div>
+                </div>
+                <div class="card-body" id="userListBody"></div>
+            </div>
+        </div>
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-header">Kullanıcı Ekle/Güncelle</div>
+                <div class="card-body">
+                    <form id="userForm" class="row g-2">
+                        <input type="hidden" id="userId" />
+                        <div class="col-12">
+                            <label class="form-label">Ad</label>
+                            <input type="text" id="name" class="form-control" required />
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">E-posta</label>
+                            <input type="email" id="email" class="form-control" required />
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label">Cinsiyet</label>
+                            <select id="gender" class="form-select">
+                                <option value="male">male</option>
+                                <option value="female">female</option>
+                            </select>
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label">Durum</label>
+                            <select id="status" class="form-select">
+                                <option value="active">active</option>
+                                <option value="inactive">inactive</option>
+                            </select>
+                        </div>
+                        <div class="col-12 d-flex gap-2 mt-2">
+                            <button type="submit" class="btn btn-primary">Kaydet</button>
+                            <button type="button" id="resetBtn" class="btn btn-outline-secondary">Temizle</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script src="~/js/gorest-admin.js" asp-append-version="true"></script>
+}

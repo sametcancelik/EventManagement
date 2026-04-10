@@ -1,0 +1,83 @@
+@model GH.Application.DTOs.Events.EventDetailsDto
+@{
+    ViewData["Title"] = "Etkinlik Detayı";
+    var available = ViewBag.AvailableParticipants as IEnumerable<GH.Application.DTOs.Participants.ParticipantDto> ?? Enumerable.Empty<GH.Application.DTOs.Participants.ParticipantDto>();
+}
+
+<div class="container py-5" data-event-id="@Model.Id">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-1">
+                    <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Etkinlikler</a></li>
+                    <li class="breadcrumb-item active">Detay</li>
+                </ol>
+            </nav>
+            <h2 class="fw-bold text-primary mb-0">@Model.Title</h2>
+        </div>
+        <a class="btn btn-outline-secondary shadow-sm" href="@Url.Action("Index","Home")">
+            <i class="bi bi-arrow-left me-2"></i>Listeye Dön
+        </a>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-header bg-white py-3 border-bottom-0">
+                    <h5 class="card-title fw-bold mb-0 text-dark"><i class="bi bi-info-circle me-2 text-primary"></i>Etkinlik Bilgileri</h5>
+                </div>
+                <div class="card-body pt-0">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item px-0 py-3">
+                            <small class="text-muted d-block text-uppercase fw-bold ls-1">Tarih & Saat</small>
+                            <span class="text-dark fw-semibold">@Model.Date.ToString("dd MMMM yyyy, HH:mm")</span>
+                        </li>
+                        <li class="list-group-item px-0 py-3">
+                            <small class="text-muted d-block text-uppercase fw-bold ls-1">Konum</small>
+                            <span class="text-dark fw-semibold"><i class="bi bi-geo-alt text-danger me-1"></i>@Model.Location</span>
+                        </li>
+                        <li class="list-group-item px-0 py-3 border-bottom-0">
+                            <small class="text-muted d-block text-uppercase fw-bold ls-1 mb-2">Açıklama</small>
+                            <p class="text-dark mb-0 bg-light p-3 rounded shadow-inner">@Model.Details</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm h-100">
+                <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center border-bottom">
+                    <h5 class="card-title fw-bold mb-0 text-dark"><i class="bi bi-people me-2 text-primary"></i>Katılımcı Listesi</h5>
+                    
+                    <div class="input-group input-group-sm" style="width: 320px;">
+                        <select id="participantSelect" class="form-select border-primary shadow-none">
+                            <option value="">Katılımcı Seçin...</option>
+                            @foreach (var p in available)
+                            {
+                                <option value="@p.Id">@p.FirstName @p.LastName</option>
+                            }
+                        </select>
+                        <button id="addParticipantBtn" class="btn btn-primary px-3 shadow-sm">
+                            <i class="bi bi-plus-lg"></i> Ekle
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="card-body" id="attendeesContainer">
+                    @await Html.PartialAsync("_Attendees", Model)
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .ls-1 { letter-spacing: 0.5px; font-size: 0.75rem; }
+    .shadow-inner { box-shadow: inset 0 2px 4px rgba(0,0,0,0.03); }
+    .list-group-item { border-color: rgba(0,0,0,0.05); }
+</style>
+
+@section Scripts {
+    <script src="~/js/event-management.js" asp-append-version="true"></script>
+}

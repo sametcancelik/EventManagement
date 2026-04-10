@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H6JyYrMy1Y0=",
+  "success": true,
+  "projectFilePath": "/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/GH.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/celik/.nuget/packages/microsoft.netcore.app.ref/9.0.12/microsoft.netcore.app.ref.9.0.12.nupkg.sha512",
+    "/Users/celik/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.12/microsoft.aspnetcore.app.ref.9.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}

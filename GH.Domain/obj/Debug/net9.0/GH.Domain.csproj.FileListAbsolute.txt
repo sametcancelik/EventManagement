@@ -1,0 +1,11 @@
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/bin/Debug/net9.0/GH.Domain.deps.json
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/bin/Debug/net9.0/GH.Domain.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/bin/Debug/net9.0/GH.Domain.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.AssemblyInfoInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.AssemblyInfo.cs
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.csproj.CoreCompileInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/refint/GH.Domain.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/GH.Domain.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Domain/obj/Debug/net9.0/ref/GH.Domain.dll

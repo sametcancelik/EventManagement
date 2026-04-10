@@ -1,0 +1,15 @@
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/bin/Debug/net9.0/GH.Application.deps.json
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/bin/Debug/net9.0/GH.Application.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/bin/Debug/net9.0/GH.Application.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/bin/Debug/net9.0/GH.Domain.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/bin/Debug/net9.0/GH.Domain.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.csproj.AssemblyReference.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.AssemblyInfoInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.AssemblyInfo.cs
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.csproj.CoreCompileInputs.cache
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Appli.3B40B574.Up2Date
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/refint/GH.Application.dll
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/GH.Application.pdb
+/Users/celik/Documents/trae_projects/EventManagement/GH.Application/obj/Debug/net9.0/ref/GH.Application.dll

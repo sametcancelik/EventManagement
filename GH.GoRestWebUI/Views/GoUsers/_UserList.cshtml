@@ -1,0 +1,16 @@
+@model IEnumerable<GH.Application.DTOs.GoRest.GoRestUserDto>
+<ul class="list-group">
+@foreach (var u in Model)
+{
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+        <div>
+            <div><strong>@u.Name</strong></div>
+            <div class="text-muted">@u.Email • @u.Gender • @u.Status</div>
+        </div>
+        <div class="btn-group btn-group-sm">
+            <button class="btn btn-outline-primary" data-edit="@u.Id">Düzenle</button>
+            <button class="btn btn-outline-danger" data-del="@u.Id">Sil</button>
+        </div>
+    </li>
+}
+</ul>

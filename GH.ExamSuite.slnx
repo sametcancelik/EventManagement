@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GH.Application/GH.Application.csproj" />
+  <Project Path="GH.Domain/GH.Domain.csproj" />
+  <Project Path="GH.GoRestWebUI/GH.GoRestWebUI.csproj" />
+  <Project Path="GH.Infrastructure/GH.Infrastructure.csproj" />
+  <Project Path="GH.WebUI/GH.WebUI.csproj" />
+</Solution>
